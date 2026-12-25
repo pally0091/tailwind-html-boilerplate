@@ -1,24 +1,19 @@
 # Ready with Tailwind setup HTML Boilerplate
 
-## Installation
-Click on Use this template 
-Or
-Download or clone this repository
+A minimal HTML and Tailwind CSS starter.
 
-Install with npm
+## Getting started
 
 ```bash
-  cd my-project
-  npm install 
-  npm run dev
+npm install
+npm run dev
 ```
-    
-Install with pnpm
+
+The watch process rebuilds `src/output.css` whenever the source files change. Open
+`src/index.html` in a browser, or use a live-server extension in your editor.
+
+For a single production build:
 
 ```bash
-  cd my-project
-  pnpm install 
-  pnpm dev
+npm run build
 ```
-
-After run dev just open it with live server from VS Code

@@ -1,16 +1,18 @@
 {
   "name": "tailwind-html",
   "version": "1.0.0",
-  "description": "",
+  "description": "A minimal Tailwind CSS HTML boilerplate",
   "main": "index.html",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "npx tailwindcss -i ./src/style.css -o ./src/output.css --watch"
+    "build": "tailwindcss -i ./src/style.css -o ./src/output.css --minify",
+    "dev": "tailwindcss -i ./src/style.css -o ./src/output.css --watch",
+    "test": "npm run build"
   },
   "keywords": [],
   "author": "Debashis Roy",
   "license": "ISC",
   "devDependencies": {
-    "tailwindcss": "^3.4.1"
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
   }
 }
